@@ -1,6 +1,6 @@
 # DaeGyeom12.github.io
 
-유대겸 (DaeGyeom Yoo) — 컴퓨터공학 포트폴리오 홈페이지
+유대겸 (DaeGyeom You) — 컴퓨터공학 포트폴리오 홈페이지
 
 - **Live site**: https://daegyeom12.github.io/
 - **기술 구성**: 정적 HTML/CSS/JS 한 파일(`index.html`), GitHub Pages로 배포
