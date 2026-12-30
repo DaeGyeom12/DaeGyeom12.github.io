@@ -3,186 +3,141 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>유대겸 (DaeGyeom You) — Computer Engineering Portfolio</title>
-  <meta name="description" content="유대겸 (DaeGyeom You)의 컴퓨터공학 포트폴리오. 동서대학교 컴퓨터공학과(부전공 스마트해양모빌리티), 2027.02 졸업예정. Backend / Server, System & Security, AI Services에 관심을 두고 있습니다." />
-  <meta name="theme-color" content="#0b0e14" />
+  <title>유대겸 (DaeGyeom You) — 컴퓨터공학 포트폴리오</title>
+  <meta name="description" content="유대겸 (DaeGyeom You)의 컴퓨터공학 포트폴리오. 동서대학교 컴퓨터공학과(부전공 스마트해양모빌리티), 2027년 2월 졸업 예정. 백엔드 / 서버, 시스템 · 보안, AI 서비스에 관심을 두고 있습니다." />
+  <meta name="theme-color" content="#ffffff" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="유대겸 (DaeGyeom You) — Computer Engineering Portfolio" />
-  <meta property="og:description" content="동서대학교 컴퓨터공학과 졸업예정. 문제를 구조로 푸는 컴공과 개발자." />
+  <meta property="og:title" content="유대겸 (DaeGyeom You) — 컴퓨터공학 포트폴리오" />
+  <meta property="og:description" content="동서대학교 컴퓨터공학과 졸업 예정. 문제를 구조로 푸는 개발자 유대겸의 포트폴리오." />
   <meta property="og:url" content="https://daegyeom12.github.io/" />
   <meta property="og:locale" content="ko_KR" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0e14'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%2334d399'/%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563EB'/%3E%3Ctext x='32' y='43' font-family='sans-serif' font-size='32' font-weight='700' fill='white' text-anchor='middle'%3E%EC%9C%A0%3C/text%3E%3C/svg%3E" />
 
-  <!-- Typography: Pretendard (jsDelivr) + JetBrains Mono (Google Fonts), with system fallbacks -->
+  <!-- Typography: Pretendard (jsDelivr), with system fallbacks -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" />
 
   <style>
     :root {
-      --bg: #0b0e14;
-      --bg-elev: #111622;
-      --bg-card: rgba(20, 26, 39, 0.86);
-      --border: rgba(148, 163, 184, 0.16);
-      --border-strong: rgba(56, 189, 248, 0.42);
-      --text: #e6edf7;
-      --text-dim: #94a3b8;
-      --text-mute: #64748b;
-      --accent: #38bdf8;
-      --accent-2: #34d399;
-      --accent-soft: rgba(56, 189, 248, 0.12);
-      --mint-soft: rgba(52, 211, 153, 0.12);
-      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --bg: #ffffff;
+      --bg-soft: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-sub: #475569;
+      --text-mute: #94a3b8;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --radius: 16px;
       --sans: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
-    html, body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--sans);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
-      min-height: 100vh;
-      background-image:
-        radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.14), transparent 36%),
-        radial-gradient(circle at 88% 18%, rgba(52, 211, 153, 0.11), transparent 34%),
-        radial-gradient(rgba(148, 163, 184, 0.11) 1px, transparent 1px);
-      background-size: auto, auto, 24px 24px;
-      padding: 20px 16px calc(40px + env(safe-area-inset-bottom));
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+      color-scheme: light;
     }
 
-    .wrap {
-      max-width: 960px;
+    a { color: inherit; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: saturate(180%) blur(12px);
+      -webkit-backdrop-filter: saturate(180%) blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 920px;
       margin: 0 auto;
-    }
-
-    /* Top bar */
-    .topbar {
+      padding: 0 24px;
+      height: 60px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding: 12px 16px;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      background: rgba(15, 20, 31, 0.78);
-      backdrop-filter: blur(14px);
-      position: sticky;
-      top: 12px;
-      z-index: 20;
-      margin-bottom: 18px;
+      gap: 16px;
     }
 
     .brand {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-family: var(--mono);
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--text);
+      font-size: 17px;
+      font-weight: 800;
       letter-spacing: -0.02em;
-    }
-
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 999px;
-      background: var(--accent-2);
-      box-shadow: 0 0 12px rgba(52, 211, 153, 0.85);
-      flex: none;
-    }
-
-    .top-pill {
-      font-family: var(--mono);
-      font-size: 11px;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 4px 10px;
-      border-radius: 999px;
+      color: var(--text);
+      text-decoration: none;
       white-space: nowrap;
     }
 
-    /* Hero */
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-      margin-bottom: 20px;
-    }
-
-    @media (min-width: 760px) {
-      .hero-grid {
-        grid-template-columns: 1.35fr 0.95fr;
-        align-items: stretch;
-      }
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 20px;
-      backdrop-filter: blur(10px);
-    }
-
-    .hero-main {
+    .nav {
       display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 18px;
-    }
-
-    .status-line {
-      display: inline-flex;
       align-items: center;
-      gap: 8px;
-      width: fit-content;
-      font-size: 12px;
-      color: var(--accent-2);
-      background: var(--mint-soft);
-      border: 1px solid rgba(52, 211, 153, 0.25);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-weight: 600;
+      gap: 2px;
+      min-width: 0;
     }
 
-    h1 {
-      font-size: clamp(26px, 5vw, 38px);
-      line-height: 1.18;
-      letter-spacing: -0.03em;
+    .nav a {
+      padding: 8px 11px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-sub);
+      text-decoration: none;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: color 0.15s ease, background 0.15s ease;
+    }
+
+    .nav a:hover { color: var(--text); background: var(--bg-soft); }
+    .nav a.nav-github { color: var(--text); font-weight: 600; }
+
+    /* Layout */
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 56px;
+      scroll-margin-top: 68px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5.4vw, 46px);
+      line-height: 1.22;
+      letter-spacing: -0.04em;
       font-weight: 800;
-      margin-top: 10px;
     }
 
-    h1 .grad {
-      background: linear-gradient(90deg, #38bdf8, #34d399);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .hero-desc {
-      margin-top: 12px;
-      font-size: 14.5px;
-      color: var(--text-dim);
-      max-width: 52ch;
+    .hero .lead {
+      margin-top: 20px;
+      max-width: 600px;
+      font-size: 17px;
+      line-height: 1.7;
+      color: var(--text-sub);
     }
 
     .hero-actions {
+      margin-top: 28px;
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
@@ -192,578 +147,613 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      min-height: 44px;
-      padding: 0 16px;
+      gap: 6px;
+      height: 46px;
+      padding: 0 20px;
       border-radius: 12px;
-      font-size: 14px;
+      font-size: 15px;
       font-weight: 650;
       text-decoration: none;
-      border: 1px solid var(--border);
-      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
     }
 
-    .btn:active { transform: scale(0.97); }
+    .btn:active { transform: scale(0.98); }
 
     .btn-primary {
-      background: linear-gradient(135deg, #38bdf8, #2dd4bf);
-      color: #061018;
-      border-color: transparent;
+      background: var(--accent);
+      color: #ffffff;
+      border: 1px solid var(--accent);
     }
 
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.03);
+    .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+    .btn-outline {
+      background: #ffffff;
       color: var(--text);
+      border: 1px solid var(--border);
     }
 
-    .btn-ghost:hover { border-color: var(--border-strong); }
+    .btn-outline:hover { border-color: var(--border-strong); background: var(--bg-soft); }
 
-    /* Terminal Card */
-    .terminal {
-      background: #080b10;
-      border: 1px solid rgba(148, 163, 184, 0.2);
-      border-radius: 20px;
-      overflow: hidden;
+    .focus-row {
+      margin-top: 28px;
       display: flex;
-      flex-direction: column;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
-    .term-head {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      padding: 11px 14px;
-      background: #0e131d;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .t-dot { width: 10px; height: 10px; border-radius: 999px; }
-    .t-red { background: #ef4444; }
-    .t-yel { background: #f59e0b; }
-    .t-grn { background: #10b981; }
-    .t-title {
-      margin-left: 8px;
-      font-family: var(--mono);
-      font-size: 12px;
-      color: var(--text-mute);
-    }
-
-    .term-body {
-      padding: 16px;
-      font-family: var(--mono);
-      font-size: 12.5px;
-      line-height: 1.75;
-      color: #cbd5e1;
-      overflow-x: auto;
-    }
-
-    .prompt { color: var(--accent-2); }
-    .cmd { color: #f8fafc; }
-    .key { color: #7dd3fc; }
-    .str { color: #a7f3d0; }
-    .cmt { color: var(--text-mute); }
-
-    /* Bento stats */
-    .bento {
+    .stats {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 12px;
-      margin-bottom: 22px;
-    }
-
-    @media (min-width: 760px) {
-      .bento { grid-template-columns: repeat(4, 1fr); }
+      margin-top: 40px;
     }
 
     .stat {
-      padding: 15px 16px;
-      border-radius: 16px;
-      background: var(--bg-card);
+      padding: 18px 20px;
       border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--bg-soft);
     }
 
-    .stat-label {
-      font-size: 12px;
-      color: var(--text-mute);
-      font-family: var(--mono);
-    }
-
-    .stat-val {
-      margin-top: 6px;
+    .stat-value {
       font-size: 20px;
       font-weight: 800;
       letter-spacing: -0.02em;
+      line-height: 1.3;
     }
 
-    .stat-sub {
+    .stat-label {
       margin-top: 2px;
-      font-size: 12px;
-      color: var(--text-dim);
-    }
-
-    /* Section Header */
-    .sec-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin: 26px 0 12px;
-      scroll-margin-top: 92px;
-    }
-
-    .sec-title {
-      font-size: 18px;
-      font-weight: 750;
-      letter-spacing: -0.02em;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .sec-title code {
-      font-family: var(--mono);
       font-size: 13px;
-      color: var(--accent);
-      font-weight: 600;
+      color: var(--text-sub);
     }
 
-    /* Filter chips */
+    /* Sections */
+    .section {
+      padding: 52px 0;
+      border-top: 1px solid var(--border);
+      scroll-margin-top: 68px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+
+    /* Filter tabs */
     .filters {
       display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      min-width: 0;
-      padding-bottom: 2px;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
     }
 
     .chip {
-      min-height: 38px;
-      padding: 0 14px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.03);
-      color: var(--text-dim);
-      font-family: var(--sans);
-      font-size: 13px;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      padding: 6px 0 8px;
+      font-family: inherit;
+      font-size: 14px;
       font-weight: 600;
+      color: var(--text-sub);
       cursor: pointer;
-      white-space: nowrap;
-      transition: all 0.14s ease;
+      transition: color 0.15s ease, border-color 0.15s ease;
     }
 
-    .chip.active {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-color: var(--border-strong);
-    }
+    .chip:hover { color: var(--text); }
+    .chip.active { color: var(--accent); border-bottom-color: var(--accent); }
 
-    /* Projects grid */
-    .projects {
+    /* Projects */
+    .projects-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 12px;
+      gap: 16px;
     }
 
-    @media (min-width: 720px) {
-      .projects { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    .proj {
+    .project-card {
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      padding: 18px;
-      border-radius: 18px;
-      background: var(--bg-card);
+      padding: 24px;
+      background: #ffffff;
       border: 1px solid var(--border);
-      transition: border-color 0.16s ease, transform 0.16s ease;
+      border-radius: var(--radius);
+      transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
     }
 
-    .proj:active { transform: scale(0.99); }
-    .proj.featured { border-color: rgba(56, 189, 248, 0.35); }
-    .proj.hidden { display: none; }
-
-    .proj-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
+    .project-card:hover {
+      border-color: var(--border-strong);
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+      transform: translateY(-2px);
     }
 
-    .proj-name {
-      font-family: var(--mono);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--text);
-    }
+    .project-card.hidden { display: none; }
 
-    .proj-badge {
-      font-size: 11px;
-      font-weight: 650;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      white-space: nowrap;
-    }
-
-    .proj-badge.mint {
-      background: var(--mint-soft);
-      color: var(--accent-2);
-    }
-
-    .proj-badge.dim {
-      background: rgba(148, 163, 184, 0.12);
-      color: var(--text-dim);
-    }
-
-    .proj-desc {
-      font-size: 13.5px;
-      color: var(--text-dim);
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: auto;
-    }
-
-    .tag {
-      font-family: var(--mono);
-      font-size: 11.5px;
-      color: #cbd5e1;
-      background: rgba(15, 23, 42, 0.85);
-      border: 1px solid var(--border);
-      padding: 3px 8px;
-      border-radius: 8px;
-    }
-
-    .proj-foot {
+    .project-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      padding-top: 8px;
-      border-top: 1px solid rgba(148, 163, 184, 0.1);
-      font-size: 12px;
-      color: var(--text-mute);
-      font-family: var(--mono);
+      margin-bottom: 12px;
     }
 
-    .proj-link {
-      color: var(--accent);
-      text-decoration: none;
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
       font-weight: 650;
       white-space: nowrap;
-      border-bottom: 1px solid rgba(56, 189, 248, 0.35);
     }
 
-    .proj-link:hover { color: var(--accent-2); border-color: var(--accent-2); }
+    .badge-award { background: var(--accent-soft); color: var(--accent); }
+    .badge-plain { background: var(--bg-soft); color: var(--text-sub); border: 1px solid var(--border); }
 
-    /* Awards & Focus */
-    .split {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    @media (min-width: 720px) {
-      .split { grid-template-columns: 1.15fr 0.85fr; }
-    }
-
-    .award-item {
-      padding: 13px 0;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
-    }
-
-    .award-item:first-child { padding-top: 0; }
-    .award-item:last-child { border-bottom: none; padding-bottom: 0; }
-
-    .award-year {
-      font-family: var(--mono);
-      font-size: 11.5px;
-      color: var(--accent-2);
-    }
-
-    .award-title {
-      margin-top: 2px;
-      font-size: 15px;
-      font-weight: 700;
-    }
-
-    .award-sub {
-      margin-top: 3px;
-      font-size: 13px;
-      color: var(--text-dim);
-    }
-
-    .stack-group { margin-bottom: 12px; }
-    .stack-group:last-child { margin-bottom: 0; }
-    .stack-label {
-      font-family: var(--mono);
-      font-size: 11.5px;
+    .project-meta {
+      font-size: 12.5px;
       color: var(--text-mute);
-      margin-bottom: 6px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .project-title {
+      font-size: 17.5px;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      line-height: 1.4;
+    }
+
+    .project-desc {
+      margin-top: 8px;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-sub);
+    }
+
+    .metrics {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .metric {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 9px;
+    }
+
+    .metric b { color: var(--accent); font-weight: 750; }
+
+    .tags {
+      margin-top: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-sub);
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .project-foot {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 13.5px;
+      font-weight: 650;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .project-link:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Awards & Education timeline */
+    .timeline {
+      list-style: none;
+      margin-left: 5px;
+      padding-left: 22px;
+      border-left: 2px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .timeline-item { position: relative; }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -28px;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2px solid var(--accent);
+    }
+
+    .timeline-date {
+      font-size: 12.5px;
+      font-weight: 650;
+      color: var(--accent);
+    }
+
+    .timeline-title {
+      margin-top: 2px;
+      font-size: 15.5px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .timeline-desc {
+      margin-top: 3px;
+      font-size: 13.5px;
+      color: var(--text-sub);
+    }
+
+    /* Tech stack */
+    .stack-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .stack-group-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-sub);
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
     }
 
     /* Footer */
     .site-footer {
-      margin-top: 34px;
-      padding-top: 16px;
-      border-top: 1px solid rgba(148, 163, 184, 0.12);
-      font-family: var(--mono);
-      font-size: 12px;
-      color: var(--text-mute);
-      text-align: center;
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      font-size: 13px;
+      color: var(--text-sub);
     }
 
-    .site-footer a {
-      color: var(--text-dim);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
     }
 
-    .site-footer a:hover { color: var(--accent); }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-links a { color: var(--text-sub); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent); }
+
+    /* Responsive */
+    @media (min-width: 720px) {
+      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner { padding: 0 16px; gap: 8px; height: 56px; }
+      .brand { font-size: 16px; }
+      .nav { gap: 0; }
+      .nav a { padding: 6px 6px; font-size: 12.5px; }
+      .container { padding: 0 16px; }
+      .hero { padding: 52px 0 44px; }
+      .hero .lead { font-size: 15.5px; }
+      .stat { padding: 14px 14px; }
+      .stat-value { font-size: 17px; }
+      .stat-label { font-size: 12px; }
+      .section { padding: 40px 0; }
+      .section-title { font-size: 20px; }
+      .project-card { padding: 20px; }
+    }
+
+    @media (max-width: 380px) {
+      .nav a { padding: 6px 4px; font-size: 12px; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <div class="brand">
-        <span class="dot"></span>
-        <span>daegyeom12.github.io</span>
-      </div>
-      <span class="top-pill">Portfolio · 2027</span>
-    </header>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#about">유대겸</a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#about">소개</a>
+        <a href="#projects">프로젝트</a>
+        <a href="#awards">수상</a>
+        <a href="#tech">기술</a>
+        <a class="nav-github" href="https://github.com/DaeGyeom12" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="hero-grid">
-      <div class="card hero-main">
-        <div>
-          <div class="status-line">Open to Busan IT Roles · 2027.02 졸업예정</div>
-          <h1>안녕하세요, <span class="grad">유대겸</span>입니다.<br />문제를 구조로 푸는 컴공과 개발자</h1>
-          <p class="hero-desc">
-            동서대학교 컴퓨터공학과(부전공 스마트해양모빌리티) 졸업예정자입니다.
-            서버·시스템 엔지니어링과 보안, AI 응용 서비스에 관심을 두고 직접 만들며 배우고 있습니다.
+  <main class="container">
+    <section class="hero" id="about">
+      <h1>안녕하세요,<br />유대겸입니다.</h1>
+      <p class="lead">
+        동서대학교 컴퓨터공학과(부전공 스마트해양모빌리티) · 백엔드, 시스템·보안, AI 서비스에 집중합니다.
+        센서 데이터와 영상, 웹 데이터를 실제로 동작하는 시스템으로 만듭니다.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+        <a class="btn btn-outline" href="https://github.com/DaeGyeom12" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <div class="focus-row" aria-label="관심 분야">
+        <span class="pill">백엔드 / 서버</span>
+        <span class="pill">시스템 · 보안</span>
+        <span class="pill">AI 서비스</span>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-value">2건</div>
+          <div class="stat-label">수상</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">4건</div>
+          <div class="stat-label">프로젝트</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">2027.02</div>
+          <div class="stat-label">졸업 예정</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-head">
+        <h2 class="section-title">프로젝트</h2>
+        <div class="filters" role="tablist" aria-label="프로젝트 필터">
+          <button class="chip active" type="button" data-filter="all" aria-pressed="true">전체</button>
+          <button class="chip" type="button" data-filter="award" aria-pressed="false">수상작</button>
+          <button class="chip" type="button" data-filter="pbl" aria-pressed="false">PBL</button>
+          <button class="chip" type="button" data-filter="drone" aria-pressed="false">드론 · 산림</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectList">
+        <article class="project-card" data-cat="award">
+          <div class="project-top">
+            <span class="badge badge-award">2025 우수상</span>
+            <span class="project-meta">2025.06 · 팀 퐁당</span>
+          </div>
+          <h3 class="project-title">이래가꼬 · MCT 드릴가공 공구수명 예측</h3>
+          <p class="project-desc">
+            MCT 드릴가공 머신의 전류·가속도(진동) 센서 데이터로 공구 잔여수명을 예측했습니다.
+            STFT와 피크·RMS·파고율 특징을 뽑아 LSTM Autoencoder로 학습했고, Grafana 실시간 대시보드까지 구성했습니다.
+            미래내일 일경험(프로젝트형) · ICT 이노베이션스퀘어 확산사업 · ㈜제일PMC 참여.
           </p>
-        </div>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">프로젝트 보기 ↓</a>
-          <a class="btn btn-ghost" href="https://github.com/DaeGyeom12/dongseo-university" target="_blank" rel="noopener noreferrer">프로젝트 저장소 ↗</a>
-          <a class="btn btn-ghost" href="https://github.com/DaeGyeom12" target="_blank" rel="noopener noreferrer">GitHub @DaeGyeom12 ↗</a>
-        </div>
-      </div>
-
-      <div class="terminal" aria-label="프로필 터미널 요약">
-        <div class="term-head">
-          <span class="t-dot t-red"></span>
-          <span class="t-dot t-yel"></span>
-          <span class="t-dot t-grn"></span>
-          <span class="t-title">whoami.json</span>
-        </div>
-        <pre class="term-body"><span class="prompt">$</span> <span class="cmd">cat profile.json</span>
-{
-  <span class="key">"name"</span>: <span class="str">"유대겸 (DaeGyeom You)"</span>,
-  <span class="key">"location"</span>: <span class="str">"Busan, KR"</span>,
-  <span class="key">"major"</span>: <span class="str">"Computer Engineering"</span>,
-  <span class="key">"minor"</span>: <span class="str">"Smart Marine Mobility"</span>,
-  <span class="key">"graduation"</span>: <span class="str">"2027-02"</span>,
-  <span class="key">"focus"</span>: [
-    <span class="str">"Backend / Server"</span>,
-    <span class="str">"System &amp; Security"</span>,
-    <span class="str">"AI Services"</span>
-  ]
-}
-<span class="cmt">// building with structure, shipping with care.</span></pre>
-      </div>
-    </section>
-
-    <section class="bento">
-      <div class="stat">
-        <div class="stat-label">PROJECTS</div>
-        <div class="stat-val">4건</div>
-        <div class="stat-sub">dongseo-university 저장소</div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">AWARDS</div>
-        <div class="stat-val">2건</div>
-        <div class="stat-sub">2025 AI 프로젝트 수상</div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">GRADUATION</div>
-        <div class="stat-val">2027.02</div>
-        <div class="stat-sub">동서대 컴퓨터공학과</div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">TARGET</div>
-        <div class="stat-val">Busan IT</div>
-        <div class="stat-sub">서버 · 시스템 · 보안</div>
-      </div>
-    </section>
-
-    <div class="sec-head" id="projects">
-      <h2 class="sec-title">대표 프로젝트 <code>/projects</code></h2>
-      <div class="filters" role="tablist" aria-label="프로젝트 필터">
-        <button class="chip active" type="button" data-filter="all" aria-pressed="true">전체</button>
-        <button class="chip" type="button" data-filter="award" aria-pressed="false">수상작</button>
-        <button class="chip" type="button" data-filter="pbl" aria-pressed="false">PBL</button>
-        <button class="chip" type="button" data-filter="drone" aria-pressed="false">드론 · 산림</button>
-      </div>
-    </div>
-
-    <section class="projects" id="projectList">
-      <article class="proj featured" data-cat="award">
-        <div class="proj-top">
-          <div class="proj-name">이래가꼬 · MCT 공구수명 예측</div>
-          <span class="proj-badge mint">2025 우수상</span>
-        </div>
-        <p class="proj-desc">
-          MCT 드릴가공 머신의 전류·가속도(진동) 센서 데이터로 공구 수명을 예측하는 모델 개발.
-          STFT·피크/RMS/Crest factor 특징과 LSTM Autoencoder를 사용했고, 발표자료 기준
-          RMSE 131.89 · R² 0.9463 (결과보고서 Epoch 50 기준 RMSE 147.81 · R² 0.9263)를 기록했습니다.
-          미래내일 일경험(프로젝트형) · ICT 이노베이션스퀘어 확산사업 · ㈜제일PMC 참여, 팀 퐁당.
-        </p>
-        <div class="tags">
-          <span class="tag">LSTM Autoencoder</span>
-          <span class="tag">STFT</span>
-          <span class="tag">Fanuc Controller</span>
-          <span class="tag">Grafana</span>
-        </div>
-        <div class="proj-foot">
-          <span>2025.06 · 팀 퐁당</span>
-          <a class="proj-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/%EC%9D%B4%EB%9E%98%EA%B0%80%EA%BC%AC%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%28%ED%90%81%EB%8B%B9%ED%8C%80%29" target="_blank" rel="noopener noreferrer">자료 보기 ↗</a>
-        </div>
-      </article>
-
-      <article class="proj featured" data-cat="award">
-        <div class="proj-top">
-          <div class="proj-name">개인 맞춤형 댓글 필터링 (졸업논문)</div>
-          <span class="proj-badge mint">2025 특별상</span>
-        </div>
-        <p class="proj-desc">
-          사용자가 등록한 금칙어로 YouTube·네이버 뉴스 댓글을 실시간으로 필터링(블러)하는 Chrome 확장 프로그램.
-          Manifest V3·MutationObserver·Google OAuth2 프론트엔드와 FastAPI·SQLAlchemy·MySQL 8.0 백엔드(Docker Compose)로 구성했습니다.
-          졸업논문 「개인 맞춤형 댓글 필터링 Chrome 확장 프로그램 시스템 개발」(유대겸·고태희, 지도교수 이병국) · 쇼미더동서AI 특별상.
-        </p>
-        <div class="tags">
-          <span class="tag">Chrome Extension</span>
-          <span class="tag">Manifest V3</span>
-          <span class="tag">FastAPI</span>
-          <span class="tag">MySQL 8.0</span>
-          <span class="tag">Docker Compose</span>
-        </div>
-        <div class="proj-foot">
-          <span>2025.11 · 졸업논문</span>
-          <a class="proj-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/03_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EA%B0%9C%EC%9D%B8%ED%99%94_%EB%8C%93%EA%B8%80_%ED%95%84%ED%84%B0%EB%A7%81" target="_blank" rel="noopener noreferrer">자료 보기 ↗</a>
-        </div>
-      </article>
-
-      <article class="proj" data-cat="pbl">
-        <div class="proj-top">
-          <div class="proj-name">헬리케리어 · 부표 객체인식 PBL</div>
-          <span class="proj-badge">PBL · 2025.12</span>
-        </div>
-        <p class="proj-desc">
-          자율운항선박 PBL — 동일한 해상 카메라 영상(1920×1080@30fps, 3,000프레임)으로
-          딥러닝 YOLOv5와 전통 비전 OpenCV(HSV + Contour)의 부표 인식 성능을 정량 비교했습니다.
-          인식 성공률 96.2% vs 61.4%, FPS 29.7(GPU) vs 31.5(CPU).
-          자율운항선박 PBL 전문가 과정 · 2025 기업 애로기술 포트폴리오 경진대회, 팀 헬리케리어(팀장).
-        </p>
-        <div class="tags">
-          <span class="tag">Python</span>
-          <span class="tag">YOLOv5</span>
-          <span class="tag">OpenCV</span>
-          <span class="tag">NVIDIA GPU</span>
-        </div>
-        <div class="proj-foot">
-          <span>2025.12 · 팀 헬리케리어(팀장)</span>
-          <a class="proj-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/01_PBL_%ED%97%AC%EB%A6%AC%EC%BC%80%EB%A6%AC%EC%96%B4_%EB%B6%80%ED%91%9C_%EA%B0%9D%EC%B2%B4%EC%9D%B8%EC%8B%9D" target="_blank" rel="noopener noreferrer">자료 보기 ↗</a>
-        </div>
-      </article>
-
-      <article class="proj" data-cat="drone">
-        <div class="proj-top">
-          <div class="proj-name">라오스 산림 보호 드론 AI</div>
-          <span class="proj-badge">2025.06</span>
-        </div>
-        <p class="proj-desc">
-          위성·지상 순찰의 한계를 넘기 위한 풍선 드론 기반 라오스 산림 보호 시스템.
-          RGB·열화상·SAR 센서와 YOLOv8-Fire로 연기·불법벌목을 보조 감지하고,
-          평균 탐지 시간 5시간 → 10분 단축을 목표로 했습니다. 팀 퐁당.
-        </p>
-        <div class="tags">
-          <span class="tag">YOLOv8-Fire</span>
-          <span class="tag">Balloon Drone</span>
-          <span class="tag">RGB / Thermal / SAR</span>
-          <span class="tag">Edge (RTX 3000)</span>
-        </div>
-        <div class="proj-foot">
-          <span>2025.06 · 팀 퐁당</span>
-          <a class="proj-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/04_%EB%9D%BC%EC%98%A4%EC%8A%A4_%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8_%EB%93%9C%EB%A1%A0_AI" target="_blank" rel="noopener noreferrer">자료 보기 ↗</a>
-        </div>
-      </article>
-    </section>
-
-    <div class="sec-head" id="about">
-      <h2 class="sec-title">수상 · 관심 기술 <code>/about</code></h2>
-    </div>
-
-    <section class="split">
-      <div class="card">
-        <div class="award-item">
-          <div class="award-year">2025 · AWARD</div>
-          <div class="award-title">부산벤처기업협회 우수상</div>
-          <div class="award-sub">'이래가꼬' AI 프로젝트</div>
-        </div>
-        <div class="award-item">
-          <div class="award-year">2025 · AWARD</div>
-          <div class="award-title">동서대 소프트웨어융합대학장 특별상</div>
-          <div class="award-sub">쇼미더동서AI — 개인맞춤형 댓글필터링 시스템 개발</div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="stack-group">
-          <div class="stack-label">INTERESTS</div>
-          <div class="tags">
-            <span class="tag">Backend / Server</span>
-            <span class="tag">System Engineer</span>
-            <span class="tag">Security</span>
-            <span class="tag">ITSM</span>
+          <div class="metrics">
+            <span class="metric">RMSE <b>131.89</b></span>
+            <span class="metric">R² <b>0.9463</b></span>
+            <span class="metric">부산벤처기업협회 <b>우수상</b></span>
           </div>
-        </div>
-        <div class="stack-group">
-          <div class="stack-label">CERTIFICATION (예정)</div>
           <div class="tags">
-            <span class="tag">SQLD (2027.03 응시 예정)</span>
-          </div>
-        </div>
-        <div class="stack-group">
-          <div class="stack-label">TECH STACK</div>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">Docker Compose</span>
-            <span class="tag">Chrome Extension</span>
-            <span class="tag">YOLOv5</span>
-            <span class="tag">OpenCV</span>
             <span class="tag">LSTM Autoencoder</span>
+            <span class="tag">STFT</span>
+            <span class="tag">Fanuc 컨트롤러</span>
             <span class="tag">Grafana</span>
           </div>
-        </div>
+          <div class="project-foot">
+            <a class="project-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/%EC%9D%B4%EB%9E%98%EA%B0%80%EA%BC%AC%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%28%ED%90%81%EB%8B%B9%ED%8C%80%29" target="_blank" rel="noopener noreferrer">GitHub 보기 →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="award">
+          <div class="project-top">
+            <span class="badge badge-award">2025 특별상</span>
+            <span class="project-meta">2025.11 · 졸업논문</span>
+          </div>
+          <h3 class="project-title">개인 맞춤형 댓글 필터링 Chrome 확장 프로그램</h3>
+          <p class="project-desc">
+            사용자가 등록한 금칙어로 YouTube·네이버 뉴스 댓글을 실시간으로 블러 처리하는 Chrome 확장 프로그램입니다.
+            Manifest V3·MutationObserver 기반 확장과 FastAPI·SQLAlchemy·MySQL 8.0 백엔드(Docker Compose)로 구성했습니다.
+            졸업논문 「개인 맞춤형 댓글 필터링 Chrome 확장 프로그램 시스템 개발」(공동연구 고태희, 지도교수 이병국).
+          </p>
+          <div class="metrics">
+            <span class="metric">쇼미더동서AI <b>특별상</b></span>
+            <span class="metric">Manifest V3 확장 + <b>FastAPI</b> 백엔드</span>
+          </div>
+          <div class="tags">
+            <span class="tag">Chrome Extension</span>
+            <span class="tag">Manifest V3</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">MySQL 8.0</span>
+            <span class="tag">Docker Compose</span>
+          </div>
+          <div class="project-foot">
+            <a class="project-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/03_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EA%B0%9C%EC%9D%B8%ED%99%94_%EB%8C%93%EA%B8%80_%ED%95%84%ED%84%B0%EB%A7%81" target="_blank" rel="noopener noreferrer">GitHub 보기 →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="pbl">
+          <div class="project-top">
+            <span class="badge badge-plain">PBL</span>
+            <span class="project-meta">2025.12 · 팀 헬리케리어 (팀장)</span>
+          </div>
+          <h3 class="project-title">헬리케리어 · 자율운항선박 부표 객체 인식</h3>
+          <p class="project-desc">
+            자율운항선박 PBL — 동일한 해상 카메라 영상(1920×1080@30fps, 3,000프레임)으로 딥러닝 YOLOv5와
+            전통 비전 OpenCV(HSV + 윤곽선)의 부표 인식 성능을 정량 비교했습니다.
+            인식 성공률 96.2% 대 61.4%, FPS 29.7(GPU) 대 31.5(CPU).
+          </p>
+          <div class="metrics">
+            <span class="metric">인식 성공률 <b>96.2%</b> 대 61.4%</span>
+            <span class="metric">3,000프레임 검증</span>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">YOLOv5</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">NVIDIA GPU</span>
+          </div>
+          <div class="project-foot">
+            <a class="project-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/01_PBL_%ED%97%AC%EB%A6%AC%EC%BC%80%EB%A6%AC%EC%96%B4_%EB%B6%80%ED%91%9C_%EA%B0%9D%EC%B2%B4%EC%9D%B8%EC%8B%9D" target="_blank" rel="noopener noreferrer">GitHub 보기 →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="drone">
+          <div class="project-top">
+            <span class="badge badge-plain">드론 · 산림</span>
+            <span class="project-meta">2025.06 · 팀 퐁당</span>
+          </div>
+          <h3 class="project-title">라오스 산림 보호 드론 AI</h3>
+          <p class="project-desc">
+            위성·지상 순찰의 한계를 넘기 위한 풍선 드론 기반 라오스 산림 보호 시스템입니다.
+            RGB·열화상·SAR 다중 센서와 YOLOv8-Fire로 연기·불법벌목을 보조 감지하고,
+            평균 탐지 시간을 5시간에서 10분 내로 줄이는 것을 목표로 했습니다.
+          </p>
+          <div class="metrics">
+            <span class="metric">탐지 시간 <b>5시간 → 10분</b> 목표</span>
+            <span class="metric">감시 반경 <b>10km</b></span>
+          </div>
+          <div class="tags">
+            <span class="tag">YOLOv8-Fire</span>
+            <span class="tag">풍선 드론</span>
+            <span class="tag">RGB · 열화상 · SAR</span>
+            <span class="tag">엣지 (RTX 3000)</span>
+          </div>
+          <div class="project-foot">
+            <a class="project-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/04_%EB%9D%BC%EC%98%A4%EC%8A%A4_%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8_%EB%93%9C%EB%A1%A0_AI" target="_blank" rel="noopener noreferrer">GitHub 보기 →</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <footer class="site-footer">
-      © 2026 유대겸 (DaeGyeom You) · <a href="https://github.com/DaeGyeom12" target="_blank" rel="noopener noreferrer">github.com/DaeGyeom12</a>
-    </footer>
-  </div>
+    <section class="section" id="awards">
+      <div class="section-head">
+        <h2 class="section-title">수상 · 학력</h2>
+      </div>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-date">2025</div>
+          <div class="timeline-title">부산벤처기업협회 우수상</div>
+          <div class="timeline-desc">'이래가꼬' 프로젝트 — MCT 드릴가공 머신 공구수명 예측모델 개발 (팀 퐁당)</div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-date">2025</div>
+          <div class="timeline-title">쇼미더동서AI 특별상 · 동서대 소프트웨어융합대학장 특별상</div>
+          <div class="timeline-desc">개인 맞춤형 댓글 필터링 Chrome 확장 프로그램 (졸업논문)</div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-date">2027년 2월</div>
+          <div class="timeline-title">동서대학교 컴퓨터공학과 졸업 예정</div>
+          <div class="timeline-desc">부전공: 스마트해양모빌리티</div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-date">2027년 3월</div>
+          <div class="timeline-title">SQLD 취득 예정</div>
+          <div class="timeline-desc">SQL 개발자 자격증 응시 예정</div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="tech">
+      <div class="section-head">
+        <h2 class="section-title">기술 스택</h2>
+      </div>
+      <div class="stack-list">
+        <div class="stack-group">
+          <h3 class="stack-group-title">백엔드 · 서버</h3>
+          <div class="pill-row">
+            <span class="pill">Python</span>
+            <span class="pill">FastAPI</span>
+            <span class="pill">SQLAlchemy</span>
+            <span class="pill">PyMySQL</span>
+            <span class="pill">MySQL 8.0</span>
+            <span class="pill">Docker Compose</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h3 class="stack-group-title">AI · 컴퓨터 비전</h3>
+          <div class="pill-row">
+            <span class="pill">OpenCV</span>
+            <span class="pill">YOLOv5</span>
+            <span class="pill">YOLOv8-Fire</span>
+            <span class="pill">LSTM Autoencoder</span>
+            <span class="pill">STFT</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h3 class="stack-group-title">확장 프로그램 · 도구</h3>
+          <div class="pill-row">
+            <span class="pill">Chrome Extension</span>
+            <span class="pill">Manifest V3</span>
+            <span class="pill">Grafana</span>
+            <span class="pill">Fanuc 컨트롤러</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 유대겸 (DaeGyeom You) · 부산, 대한민국</span>
+      <span class="footer-links">
+        <a href="https://github.com/DaeGyeom12" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/DaeGyeom12/dongseo-university" target="_blank" rel="noopener noreferrer">프로젝트 아카이브</a>
+        <a href="https://github.com/DaeGyeom12/DaeGyeom12" target="_blank" rel="noopener noreferrer">프로필 저장소</a>
+      </span>
+    </div>
+  </footer>
 
   <script>
     const buttons = document.querySelectorAll('[data-filter]');
-    const cards = document.querySelectorAll('#projectList .proj');
+    const cards = document.querySelectorAll('#projectList .project-card');
 
     buttons.forEach(btn => {
       btn.addEventListener('click', () => {
