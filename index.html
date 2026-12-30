@@ -452,6 +452,16 @@
       font-family: var(--mono);
     }
 
+    .proj-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 650;
+      white-space: nowrap;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.35);
+    }
+
+    .proj-link:hover { color: var(--accent-2); border-color: var(--accent-2); }
+
     /* Awards & Focus */
     .split {
       display: grid;
@@ -540,6 +550,7 @@
         </div>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#projects">프로젝트 보기 ↓</a>
+          <a class="btn btn-ghost" href="https://github.com/DaeGyeom12/dongseo-university" target="_blank" rel="noopener noreferrer">프로젝트 저장소 ↗</a>
           <a class="btn btn-ghost" href="https://github.com/DaeGyeom12" target="_blank" rel="noopener noreferrer">GitHub @DaeGyeom12 ↗</a>
         </div>
       </div>
@@ -571,8 +582,8 @@
     <section class="bento">
       <div class="stat">
         <div class="stat-label">PROJECTS</div>
-        <div class="stat-val">2건+</div>
-        <div class="stat-sub">2025 수상작 중심</div>
+        <div class="stat-val">4건</div>
+        <div class="stat-sub">dongseo-university 저장소</div>
       </div>
       <div class="stat">
         <div class="stat-label">AWARDS</div>
@@ -595,49 +606,101 @@
       <h2 class="sec-title">대표 프로젝트 <code>/projects</code></h2>
       <div class="filters" role="tablist" aria-label="프로젝트 필터">
         <button class="chip active" type="button" data-filter="all" aria-pressed="true">전체</button>
-        <button class="chip" type="button" data-filter="ai" aria-pressed="false">AI · 수상작</button>
-        <button class="chip" type="button" data-filter="capstone" aria-pressed="false">캡스톤</button>
+        <button class="chip" type="button" data-filter="award" aria-pressed="false">수상작</button>
+        <button class="chip" type="button" data-filter="pbl" aria-pressed="false">PBL</button>
+        <button class="chip" type="button" data-filter="drone" aria-pressed="false">드론 · 산림</button>
       </div>
     </div>
 
     <section class="projects" id="projectList">
-      <article class="proj featured" data-cat="ai">
+      <article class="proj featured" data-cat="award">
         <div class="proj-top">
-          <div class="proj-name">eraegakko-ai</div>
+          <div class="proj-name">이래가꼬 · MCT 공구수명 예측</div>
           <span class="proj-badge mint">2025 우수상</span>
         </div>
         <p class="proj-desc">
-          부산벤처기업협회 우수상 수상작('이래가꼬' AI 프로젝트).
-          코드·README·데모는 정리 후 이곳에 연결됩니다.
+          MCT 드릴가공 머신의 전류·가속도(진동) 센서 데이터로 공구 수명을 예측하는 모델 개발.
+          STFT·피크/RMS/Crest factor 특징과 LSTM Autoencoder를 사용했고, 발표자료 기준
+          RMSE 131.89 · R² 0.9463 (결과보고서 Epoch 50 기준 RMSE 147.81 · R² 0.9263)를 기록했습니다.
+          미래내일 일경험(프로젝트형) · ICT 이노베이션스퀘어 확산사업 · ㈜제일PMC 참여, 팀 퐁당.
         </p>
         <div class="tags">
-          <span class="tag">2025 Award</span>
-          <span class="tag">AI Project</span>
-          <span class="tag">업로드 예정</span>
+          <span class="tag">LSTM Autoencoder</span>
+          <span class="tag">STFT</span>
+          <span class="tag">Fanuc Controller</span>
+          <span class="tag">Grafana</span>
         </div>
         <div class="proj-foot">
-          <span>2025</span>
-          <span class="proj-badge dim">파일 반영 예정</span>
+          <span>2025.06 · 팀 퐁당</span>
+          <a class="proj-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/%EC%9D%B4%EB%9E%98%EA%B0%80%EA%BC%AC%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%28%ED%90%81%EB%8B%B9%ED%8C%80%29" target="_blank" rel="noopener noreferrer">자료 보기 ↗</a>
         </div>
       </article>
 
-      <article class="proj featured" data-cat="capstone">
+      <article class="proj featured" data-cat="award">
         <div class="proj-top">
-          <div class="proj-name">comment-filter-ai</div>
+          <div class="proj-name">개인 맞춤형 댓글 필터링 (졸업논문)</div>
           <span class="proj-badge mint">2025 특별상</span>
         </div>
         <p class="proj-desc">
-          동서대 소프트웨어융합대학장 특별상 수상작(쇼미더동서AI — 개인맞춤형 댓글필터링 시스템 개발).
-          상세 아키텍처와 기술 스택은 정리 후 업데이트됩니다.
+          사용자가 등록한 금칙어로 YouTube·네이버 뉴스 댓글을 실시간으로 필터링(블러)하는 Chrome 확장 프로그램.
+          Manifest V3·MutationObserver·Google OAuth2 프론트엔드와 FastAPI·SQLAlchemy·MySQL 8.0 백엔드(Docker Compose)로 구성했습니다.
+          졸업논문 「개인 맞춤형 댓글 필터링 Chrome 확장 프로그램 시스템 개발」(유대겸·고태희, 지도교수 이병국) · 쇼미더동서AI 특별상.
         </p>
         <div class="tags">
-          <span class="tag">2025 Award</span>
-          <span class="tag">Capstone</span>
-          <span class="tag">업로드 예정</span>
+          <span class="tag">Chrome Extension</span>
+          <span class="tag">Manifest V3</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">MySQL 8.0</span>
+          <span class="tag">Docker Compose</span>
         </div>
         <div class="proj-foot">
-          <span>2025</span>
-          <span class="proj-badge dim">파일 반영 예정</span>
+          <span>2025.11 · 졸업논문</span>
+          <a class="proj-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/03_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EA%B0%9C%EC%9D%B8%ED%99%94_%EB%8C%93%EA%B8%80_%ED%95%84%ED%84%B0%EB%A7%81" target="_blank" rel="noopener noreferrer">자료 보기 ↗</a>
+        </div>
+      </article>
+
+      <article class="proj" data-cat="pbl">
+        <div class="proj-top">
+          <div class="proj-name">헬리케리어 · 부표 객체인식 PBL</div>
+          <span class="proj-badge">PBL · 2025.12</span>
+        </div>
+        <p class="proj-desc">
+          자율운항선박 PBL — 동일한 해상 카메라 영상(1920×1080@30fps, 3,000프레임)으로
+          딥러닝 YOLOv5와 전통 비전 OpenCV(HSV + Contour)의 부표 인식 성능을 정량 비교했습니다.
+          인식 성공률 96.2% vs 61.4%, FPS 29.7(GPU) vs 31.5(CPU).
+          자율운항선박 PBL 전문가 과정 · 2025 기업 애로기술 포트폴리오 경진대회, 팀 헬리케리어(팀장).
+        </p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">YOLOv5</span>
+          <span class="tag">OpenCV</span>
+          <span class="tag">NVIDIA GPU</span>
+        </div>
+        <div class="proj-foot">
+          <span>2025.12 · 팀 헬리케리어(팀장)</span>
+          <a class="proj-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/01_PBL_%ED%97%AC%EB%A6%AC%EC%BC%80%EB%A6%AC%EC%96%B4_%EB%B6%80%ED%91%9C_%EA%B0%9D%EC%B2%B4%EC%9D%B8%EC%8B%9D" target="_blank" rel="noopener noreferrer">자료 보기 ↗</a>
+        </div>
+      </article>
+
+      <article class="proj" data-cat="drone">
+        <div class="proj-top">
+          <div class="proj-name">라오스 산림 보호 드론 AI</div>
+          <span class="proj-badge">2025.06</span>
+        </div>
+        <p class="proj-desc">
+          위성·지상 순찰의 한계를 넘기 위한 풍선 드론 기반 라오스 산림 보호 시스템.
+          RGB·열화상·SAR 센서와 YOLOv8-Fire로 연기·불법벌목을 보조 감지하고,
+          평균 탐지 시간 5시간 → 10분 단축을 목표로 했습니다. 팀 퐁당.
+        </p>
+        <div class="tags">
+          <span class="tag">YOLOv8-Fire</span>
+          <span class="tag">Balloon Drone</span>
+          <span class="tag">RGB / Thermal / SAR</span>
+          <span class="tag">Edge (RTX 3000)</span>
+        </div>
+        <div class="proj-foot">
+          <span>2025.06 · 팀 퐁당</span>
+          <a class="proj-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/04_%EB%9D%BC%EC%98%A4%EC%8A%A4_%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8_%EB%93%9C%EB%A1%A0_AI" target="_blank" rel="noopener noreferrer">자료 보기 ↗</a>
         </div>
       </article>
     </section>
@@ -679,7 +742,15 @@
         <div class="stack-group">
           <div class="stack-label">TECH STACK</div>
           <div class="tags">
-            <span class="tag">프로젝트 정리 후 업데이트 예정</span>
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Docker Compose</span>
+            <span class="tag">Chrome Extension</span>
+            <span class="tag">YOLOv5</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">LSTM Autoencoder</span>
+            <span class="tag">Grafana</span>
           </div>
         </div>
       </div>
