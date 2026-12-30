@@ -265,6 +265,7 @@
     .project-card {
       display: flex;
       flex-direction: column;
+      height: 100%;
       padding: 24px;
       background: #ffffff;
       border: 1px solid var(--border);
@@ -382,6 +383,35 @@
       text-underline-offset: 3px;
     }
 
+    /* Featured project card (1 + 2 + 2 layout) */
+    .project-featured .featured-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .featured-main,
+    .featured-side { min-width: 0; }
+
+    .side-label {
+      display: none;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text-sub);
+    }
+
+    .projects-grid.showcase .project-featured .project-title {
+      font-size: 19px;
+      line-height: 1.38;
+    }
+
+    .projects-grid.showcase .project-featured .side-label { display: block; }
+    .projects-grid.showcase .project-featured .metrics { margin-top: 0; }
+    .projects-grid.showcase .project-featured .tags { margin-top: 0; margin-bottom: 0; }
+    .projects-grid.showcase .project-featured .side-group + .side-group { margin-top: 18px; }
+    .projects-grid.showcase .project-featured .featured-body { padding-bottom: 22px; }
+
     /* Awards & Education timeline */
     .timeline {
       list-style: none;
@@ -483,6 +513,35 @@
     /* Responsive */
     @media (min-width: 720px) {
       .projects-grid { grid-template-columns: repeat(2, 1fr); }
+      .projects-grid[data-count="1"] { grid-template-columns: 1fr; }
+      .project-card.span-full { grid-column: 1 / -1; }
+
+      .projects-grid.showcase .project-featured {
+        grid-column: 1 / -1;
+        padding: 28px 30px;
+      }
+
+      .projects-grid.showcase .project-featured .featured-body {
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+        column-gap: 28px;
+        padding-bottom: 24px;
+      }
+
+      .projects-grid.showcase .project-featured .featured-side {
+        border-left: 1px solid var(--border);
+        padding-left: 28px;
+      }
+
+      .projects-grid.showcase .project-featured .project-title {
+        font-size: 22px;
+        line-height: 1.35;
+      }
+
+      .projects-grid.showcase .project-featured .project-desc {
+        margin-top: 10px;
+        font-size: 14.5px;
+        line-height: 1.75;
+      }
     }
 
     @media (max-width: 640px) {
@@ -565,31 +624,69 @@
         </div>
       </div>
 
-      <div class="projects-grid" id="projectList">
-        <article class="project-card" data-cat="award">
-          <div class="project-top">
-            <span class="badge badge-award">2025 우수상</span>
-            <span class="project-meta">2025.06 팀 퐁당</span>
-          </div>
-          <h3 class="project-title">이래가꼬 MCT 드릴가공 공구수명 예측</h3>
-          <p class="project-desc">
-            MCT 드릴가공 머신의 전류와 가속도(진동) 센서 데이터로 공구 잔여수명을 예측했습니다.
-            STFT와 피크 RMS 파고율 특징을 뽑아 LSTM Autoencoder로 학습했고 Grafana 실시간 대시보드까지 구성했습니다.
-            미래내일 일경험(프로젝트형)과 ICT 이노베이션스퀘어 확산사업에 ㈜제일PMC와 함께 참여했습니다.
-          </p>
-          <div class="metrics">
-            <span class="metric">RMSE <b>131.89</b></span>
-            <span class="metric">R² <b>0.9463</b></span>
-            <span class="metric">부산벤처기업협회 <b>우수상</b></span>
-          </div>
-          <div class="tags">
-            <span class="tag">LSTM Autoencoder</span>
-            <span class="tag">STFT</span>
-            <span class="tag">Fanuc 컨트롤러</span>
-            <span class="tag">Grafana</span>
+      <div class="projects-grid showcase" id="projectList" data-count="5">
+        <article class="project-card project-featured" data-cat="award" data-featured>
+          <div class="featured-body">
+            <div class="featured-main">
+              <div class="project-top">
+                <span class="badge badge-award">2025 우수상</span>
+                <span class="project-meta">2025.06 팀 퐁당</span>
+              </div>
+              <h3 class="project-title">이래가꼬 MCT 드릴가공 공구수명 예측</h3>
+              <p class="project-desc">
+                MCT 드릴가공 머신의 전류와 가속도(진동) 센서 데이터로 공구 잔여수명을 예측했습니다.
+                STFT와 피크 RMS 파고율 특징을 뽑아 LSTM Autoencoder로 학습했고 Grafana 실시간 대시보드까지 구성했습니다.
+                미래내일 일경험(프로젝트형)과 ICT 이노베이션스퀘어 확산사업에 ㈜제일PMC와 함께 참여했습니다.
+              </p>
+            </div>
+            <div class="featured-side">
+              <div class="side-group">
+                <div class="side-label">핵심 지표</div>
+                <div class="metrics">
+                  <span class="metric">RMSE <b>131.89</b></span>
+                  <span class="metric">R² <b>0.9463</b></span>
+                  <span class="metric">부산벤처기업협회 <b>우수상</b></span>
+                </div>
+              </div>
+              <div class="side-group">
+                <div class="side-label">사용 기술</div>
+                <div class="tags">
+                  <span class="tag">LSTM Autoencoder</span>
+                  <span class="tag">STFT</span>
+                  <span class="tag">Fanuc 컨트롤러</span>
+                  <span class="tag">Grafana</span>
+                </div>
+              </div>
+            </div>
           </div>
           <div class="project-foot">
             <a class="project-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/%EC%9D%B4%EB%9E%98%EA%B0%80%EA%BC%AC%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%28%ED%90%81%EB%8B%B9%ED%8C%80%29" target="_blank" rel="noopener noreferrer">GitHub 보기</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="pbl">
+          <div class="project-top">
+            <span class="badge badge-plain">PBL</span>
+            <span class="project-meta">2025.12 팀 헬리케리어 (팀장)</span>
+          </div>
+          <h3 class="project-title">헬리케리어 자율운항선박 부표 객체 인식</h3>
+          <p class="project-desc">
+            자율운항선박 PBL에서 동일한 해상 카메라 영상(1920×1080@30fps 3,000프레임)으로 딥러닝 YOLOv5와
+            전통 비전 OpenCV(HSV + 윤곽선)의 부표 인식 성능을 정량 비교했습니다.
+            인식 성공률 96.2% 대 61.4%이고 FPS는 29.7(GPU) 대 31.5(CPU)입니다.
+          </p>
+          <div class="metrics">
+            <span class="metric">인식 성공률 <b>96.2%</b> 대 61.4%</span>
+            <span class="metric">3,000프레임 검증</span>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">YOLOv5</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">NVIDIA GPU</span>
+          </div>
+          <div class="project-foot">
+            <a class="project-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/01_PBL_%ED%97%AC%EB%A6%AC%EC%BC%80%EB%A6%AC%EC%96%B4_%EB%B6%80%ED%91%9C_%EA%B0%9D%EC%B2%B4%EC%9D%B8%EC%8B%9D" target="_blank" rel="noopener noreferrer">GitHub 보기</a>
           </div>
         </article>
 
@@ -617,32 +714,6 @@
           </div>
           <div class="project-foot">
             <a class="project-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/03_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EA%B0%9C%EC%9D%B8%ED%99%94_%EB%8C%93%EA%B8%80_%ED%95%84%ED%84%B0%EB%A7%81" target="_blank" rel="noopener noreferrer">GitHub 보기</a>
-          </div>
-        </article>
-
-        <article class="project-card" data-cat="pbl">
-          <div class="project-top">
-            <span class="badge badge-plain">PBL</span>
-            <span class="project-meta">2025.12 팀 헬리케리어 (팀장)</span>
-          </div>
-          <h3 class="project-title">헬리케리어 자율운항선박 부표 객체 인식</h3>
-          <p class="project-desc">
-            자율운항선박 PBL에서 동일한 해상 카메라 영상(1920×1080@30fps 3,000프레임)으로 딥러닝 YOLOv5와
-            전통 비전 OpenCV(HSV + 윤곽선)의 부표 인식 성능을 정량 비교했습니다.
-            인식 성공률 96.2% 대 61.4%이고 FPS는 29.7(GPU) 대 31.5(CPU)입니다.
-          </p>
-          <div class="metrics">
-            <span class="metric">인식 성공률 <b>96.2%</b> 대 61.4%</span>
-            <span class="metric">3,000프레임 검증</span>
-          </div>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">YOLOv5</span>
-            <span class="tag">OpenCV</span>
-            <span class="tag">NVIDIA GPU</span>
-          </div>
-          <div class="project-foot">
-            <a class="project-link" href="https://github.com/DaeGyeom12/dongseo-university/tree/main/01_PBL_%ED%97%AC%EB%A6%AC%EC%BC%80%EB%A6%AC%EC%96%B4_%EB%B6%80%ED%91%9C_%EA%B0%9D%EC%B2%B4%EC%9D%B8%EC%8B%9D" target="_blank" rel="noopener noreferrer">GitHub 보기</a>
           </div>
         </article>
 
@@ -777,23 +848,41 @@
   </footer>
 
   <script>
-    const buttons = document.querySelectorAll('[data-filter]');
-    const cards = document.querySelectorAll('#projectList .project-card');
+    const buttons = Array.from(document.querySelectorAll('[data-filter]'));
+    const grid = document.getElementById('projectList');
+    const cards = Array.from(grid.querySelectorAll('.project-card'));
+
+    function applyFilter(filter) {
+      buttons.forEach(b => {
+        const active = b.dataset.filter === filter;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+
+      cards.forEach(card => {
+        const match = filter === 'all' || card.dataset.cat === filter;
+        card.classList.toggle('hidden', !match);
+        card.classList.remove('span-full');
+      });
+
+      const visible = cards.filter(card => !card.classList.contains('hidden'));
+      const count = visible.length;
+      grid.dataset.count = String(count);
+
+      const featuredVisible = visible.some(card => card.hasAttribute('data-featured'));
+      const showcase = featuredVisible && count >= 3 && count % 2 === 1;
+      grid.classList.toggle('showcase', showcase);
+
+      if (!showcase && count > 1 && count % 2 === 1) {
+        visible[visible.length - 1].classList.add('span-full');
+      }
+    }
 
     buttons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const filter = btn.dataset.filter;
-        buttons.forEach(b => {
-          const active = b === btn;
-          b.classList.toggle('active', active);
-          b.setAttribute('aria-pressed', active ? 'true' : 'false');
-        });
-        cards.forEach(card => {
-          const match = filter === 'all' || card.dataset.cat === filter;
-          card.classList.toggle('hidden', !match);
-        });
-      });
+      btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
     });
+
+    applyFilter('all');
   </script>
 </body>
 </html>
