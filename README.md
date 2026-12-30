@@ -15,7 +15,7 @@
 | [PBL 헬리케리어 — 부표 객체인식](https://github.com/DaeGyeom12/dongseo-university/tree/main/01_PBL_%ED%97%AC%EB%A6%AC%EC%BC%80%EB%A6%AC%EC%96%B4_%EB%B6%80%ED%91%9C_%EA%B0%9D%EC%B2%B4%EC%9D%B8%EC%8B%9D) | YOLOv5 vs OpenCV 성능 비교 (인식률 96.2% vs 61.4%) | 2025.12 · 팀 헬리케리어(팀장) |
 | [라오스 산림 보호 드론 AI](https://github.com/DaeGyeom12/dongseo-university/tree/main/04_%EB%9D%BC%EC%98%A4%EC%8A%A4_%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8_%EB%93%9C%EB%A1%A0_AI) | 풍선 드론 + YOLOv8-Fire 산림·산불 조기 탐지 | 2025.06 · 팀 퐁당 |
 
-수업 프로젝트(`IP2024`, `index`, `webpage`)는 포트폴리오에서 제외했습니다.
+수업 실습 자료는 포트폴리오에서 제외했습니다.
 
 ## 업데이트 방법
 
