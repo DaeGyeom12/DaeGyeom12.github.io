@@ -256,10 +256,11 @@
     .chip.active { color: var(--accent); border-bottom-color: var(--accent); }
 
     /* Projects */
+    /* Projects: always a single full-width column (1 + 1 + 1 + 1 + 1) */
     .projects-grid {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
     }
 
     .project-card {
@@ -383,7 +384,7 @@
       text-underline-offset: 3px;
     }
 
-    /* Featured project card (1 + 2 + 2 layout) */
+    /* Featured project card (full-width card with two-column interior) */
     .project-featured .featured-body {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
@@ -513,12 +514,25 @@
 
     /* Responsive */
     @media (min-width: 720px) {
-      .projects-grid { grid-template-columns: repeat(2, 1fr); }
-      .projects-grid[data-count="1"] { grid-template-columns: 1fr; }
-      .project-card.span-full { grid-column: 1 / -1; }
+      .project-card {
+        padding: 28px 30px;
+      }
+
+      .project-card:not(.project-featured) .project-title {
+        font-size: 19px;
+        line-height: 1.38;
+      }
+
+      .project-card:not(.project-featured) .project-desc {
+        max-width: 66ch;
+        margin-top: 10px;
+        font-size: 14.5px;
+        line-height: 1.75;
+      }
+
+      .project-card:not(.project-featured) .metrics { margin-top: 16px; }
 
       .projects-grid.showcase .project-featured {
-        grid-column: 1 / -1;
         padding: 28px 30px;
       }
 
@@ -864,20 +878,13 @@
       cards.forEach(card => {
         const match = filter === 'all' || card.dataset.cat === filter;
         card.classList.toggle('hidden', !match);
-        card.classList.remove('span-full');
       });
 
       const visible = cards.filter(card => !card.classList.contains('hidden'));
-      const count = visible.length;
-      grid.dataset.count = String(count);
+      grid.dataset.count = String(visible.length);
 
       const featuredVisible = visible.some(card => card.hasAttribute('data-featured'));
-      const showcase = featuredVisible && count >= 3 && count % 2 === 1;
-      grid.classList.toggle('showcase', showcase);
-
-      if (!showcase && count > 1 && count % 2 === 1) {
-        visible[visible.length - 1].classList.add('span-full');
-      }
+      grid.classList.toggle('showcase', featuredVisible);
     }
 
     buttons.forEach(btn => {
